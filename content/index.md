@@ -22,7 +22,7 @@ enableToc: false
 ## [[poetry|诗词]]
 
 
-## 待定A
+## [[AI-human|人与人工智能]]
 
 
 ## 待定B
